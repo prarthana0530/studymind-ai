@@ -1,10 +1,10 @@
-import fitz
+import pymupdf
 
 def extract_pdf_text(uploaded_file):
     try:
         pdf_data = uploaded_file.read()
 
-        document = fitz.open(
+        document = pymupdf.open(
             stream=pdf_data,
             filetype="pdf"
         )
